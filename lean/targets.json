@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002803-B3E0-CompletelyMultiplicativeRandomSumsHaveInfiniteAbsoluteLimsup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "34a3831ada1809b2b7343fbbbca3aa7518d1ff484eab282abb2c993233c54e47",
+      "source": {
+        "revision": "af18fd5b7336776c809406600ca9112ed3103684",
+        "path": "README.md",
+        "sha256": "7937cbd90b8b7ea1c5673a8deeebd19baf0d8512420c61c6905d57e88a25c9d0",
+        "authors": [
+          "Compilers of Some of Paul’s Favorite Problems"
+        ],
+        "locator": "Some of Paul’s Favorite Problems (Budapest, July 1999), printed p. 2, item 1.11, on the left side of PDF page 3.",
+        "prior_credit": "The compilers of Some of Paul’s Favorite Problems recorded the absolute-value question in 1999. Paul Erdős posed the related signed question in 1961."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $f$ be the completely multiplicative random sign function specified below. Does the following hold with probability one?\n\n$$\\limsup_{N\\to\\infty}\\frac{\\left|\\sum_{n=1}^{N}f(n)\\right|}{\\sqrt N}=+\\infty.$$",
+          "title": "Almost-sure infinite absolute limsup for completely multiplicative random sums (Va99, item 1.11)",
+          "value": "The target asks whether the magnitude of partial sums exceeds every fixed multiple of the square root of the number of terms at arbitrarily large indices. Excursions in either direction count."
+        },
+        "zh": {
+          "statement": "设 $f$ 是下文定义的完全积性随机符号函数。下式是否以概率一成立？\n\n$$\\limsup_{N\\to\\infty}\\frac{\\left|\\sum_{n=1}^{N}f(n)\\right|}{\\sqrt N}=+\\infty.$$",
+          "title": "完全积性随机符号的归一化部分和绝对值是否几乎必然无界（Va99 第 1.11 项）",
+          "value": "该目标检验是否对任意固定倍数，都存在任意大的指标，使部分和的绝对值超过该倍数乘以项数的平方根。正向和负向波动都计入。"
+        }
+      }
+    }
+  }
 }
